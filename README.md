@@ -1,4 +1,4 @@
-# Distributed databases homework 4. Mongodb.
+# Distributed databases homework 5. Cassandra.
 Використовується клієнт з домашньої роботи №1
 
 ## 1. Попередні вимоги
