@@ -1,0 +1,12 @@
+services:
+
+  cassandra-counter-node1:
+    image: cassandra:5.0
+    container_name: cassandra-counter-node1
+    ports:
+      - "9042:9042"
+    volumes:
+      - cassandra-hw5-2-data:/var/lib/cassandra
+
+volumes:
+  cassandra-hw5-2-data:

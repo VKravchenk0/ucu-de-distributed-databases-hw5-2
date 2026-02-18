@@ -1,0 +1,12 @@
+spring:
+  application:
+    name: hw5
+
+management.endpoints.web.exposure.include: mappings,health
+
+logging:
+  level:
+    org.springframework.boot.context.config: DEBUG
+
+server:
+  port: 8080
